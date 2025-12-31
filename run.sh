@@ -4,6 +4,6 @@ set -e
 
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )"
 
-"$SCRIPT_DIR/out/src/scope"
+"$SCRIPT_DIR/out/desktop/scope"
 
 

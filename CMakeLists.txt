@@ -19,4 +19,4 @@ find_package(Qt6 COMPONENTS Widgets REQUIRED)
 
 add_subdirectory(realTimePlot/third-party)
 add_subdirectory(realTimePlot/lib)
-add_subdirectory(src)
+add_subdirectory(desktop)
