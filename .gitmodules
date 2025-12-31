@@ -1,0 +1,3 @@
+[submodule "realTimePlot"]
+	path = realTimePlot
+	url = git@github.com:filipecalasans/realTimePlot.git
