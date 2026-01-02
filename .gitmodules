@@ -1,3 +1,6 @@
 [submodule "realTimePlot"]
 	path = realTimePlot
 	url = git@github.com:filipecalasans/realTimePlot.git
+[submodule "firmware/stm32-firmware"]
+	path = firmware/stm32-firmware
+	url = git@github.com:filipecalasans/stm32-firmware.git
