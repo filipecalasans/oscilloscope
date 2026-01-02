@@ -1,18 +1,30 @@
 
-void swap(int *a, int *b) {
-    int aux = *a;
-    *a = *b;
-    *b = aux;
+#include "multitask.h"
+
+#include <stdint.h>
+
+bool count_10() {
+    static uint32_t counter = 0;
+    counter += 1;
+    return true;
 }
 
-#define SIZE 10
-static int array[SIZE] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+bool count_100() {
+    static uint32_t counter = 0;
+    counter += 1;
+    return true;
+}
 
 int main() {
-    int i = 0;
-    while(1){
-        swap(&array[i], &array[i+1]);
-        i = (i + 1) % (SIZE - 1);
+    
+    init_multitask();
+
+    add_task(0, count_10, 10);
+    add_task(1, count_100, 100);
+    
+    while(1) {
+
+        run_scheduler();
     }
     return 0;
 }

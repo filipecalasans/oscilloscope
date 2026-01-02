@@ -1,5 +1,21 @@
 include(utils)
 
+# ===========================
+# multitask static library
+# ===========================
+
+add_library(
+    multitask 
+    STATIC
+    multitask.h
+    multitask.c
+)
+target_link_libraries(multitask smt32f30x_std_peripherals)
+
+# ===========================
+# Scope - executable
+# ===========================
+
 add_executable(scope)
 
 target_sources(scope PUBLIC 
@@ -8,7 +24,7 @@ target_sources(scope PUBLIC
     newlib.c
 )
 
-target_link_libraries(scope smt32f30x_std_peripherals c m gcc)
+target_link_libraries(scope smt32f30x_std_peripherals c m gcc multitask)
 
 target_link_options(scope PUBLIC 
     -T 
