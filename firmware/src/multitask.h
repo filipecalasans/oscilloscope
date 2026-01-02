@@ -16,5 +16,6 @@ typedef struct {
 void init_multitask();
 bool add_task(int index, task_t task, uint32_t period_ms);
 void run_scheduler(void);
+bool set_task_enabled(int index, bool enabled);
 
 #endif // _MUTI_TASK_H_

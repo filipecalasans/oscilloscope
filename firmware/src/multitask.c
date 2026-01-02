@@ -72,6 +72,14 @@ void run_scheduler(void) {
     }
 }
 
+bool set_task_enabled(int index, bool enabled) {
+    if (index >= MAX_TASK || tasks[index].handler == NULL) {
+        return false;
+    }
+    tasks[index].enabled = enabled;
+    return true;
+}
+
 /**
  * @brief SysTick interrupt handler - called every 1ms
  * Only increments the global tick counter
