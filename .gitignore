@@ -38,3 +38,5 @@ Makefile*
 
 # Vim
 *.swp
+
+CLAUDE.md
